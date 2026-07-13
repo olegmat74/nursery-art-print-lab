@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://olegmat74.github.io/nursery-art-print-lab/sitemap.xml
